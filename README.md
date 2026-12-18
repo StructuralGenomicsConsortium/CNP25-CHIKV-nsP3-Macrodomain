@@ -34,6 +34,16 @@ Yibo Zhang, UCL, computational chemistry
 
 Prof Peter Coveney, UCL, computational chemistry
 
+#### ASMS team
+
+Dr. Xiaoyun Wang, Structural Genomics Consortium, University of Toronto 
+
+Dr. Jianxian Sun, Structural Genomics Consortium, University of Toronto
+
+Dr. Hui Peng, Structural Genomics Consortium, University of Toronto
+
+Dr. Levon Halabelian, Structural Genomics Consortium, University of Toronto
+
 Previous contributors:
 
 Dr Chris Waudby, UCL, NMR
