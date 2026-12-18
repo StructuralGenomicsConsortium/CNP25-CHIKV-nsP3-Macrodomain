@@ -36,6 +36,8 @@ Prof Peter Coveney, UCL, computational chemistry
 
 Previous contributors:
 
+Dr Chris Waudby, UCL, NMR
+
 Dr Hadia Almahli, Chemist at University College London @HadiaAmahli
 
 Dr. Rahman Saleem, Project coordinator at University College London @rahmanszsaleem
